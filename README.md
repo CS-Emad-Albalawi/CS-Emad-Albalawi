@@ -14,9 +14,10 @@
 
 ## 👋 نبذة · About
 
-**بالعربية:** خرّيج علوم حاسب من جامعة فهد بن سلطان، مُهتمّ ببناء حلول تقنية تخدم منظومة حوكمة البيانات في المملكة العربية السعودية. أركّز حالياً على تصميم منصّات تُجسِّد التزامات NDMO و PDPL و NCA ECC في تطبيقات عمليّة قابلة للقياس، تُترجم النص التنظيمي إلى ضوابط تشغيلية يمكن تدقيقها.
+**بالعربية:** خرّيج علوم حاسب من جامعة الأمير فهد بن سلطان، مُهتمّ ببناء حلول تقنية تخدم منظومة حوكمة البيانات في المملكة العربية السعودية. أركّز حالياً على تصميم منصّات تُجسِّد التزامات NDMO و PDPL و NCA ECC في تطبيقات عمليّة قابلة للقياس، تُترجم النص التنظيمي إلى ضوابط تشغيلية يمكن تدقيقها.
 
-**English:** Computer Science graduate from Fahd bin Sultan University, focused on building technical solutions for Saudi Arabia's data-governance ecosystem. My current work centers on designing platforms that translate NDMO, PDPL, and NCA ECC obligations into measurable, auditable software controls — turning regulatory text into operational practice.
+**English:** Computer Science graduate from Prince-
+Fahd bin Sultan University, focused on building technical solutions for Saudi Arabia's data-governance ecosystem. My current work centers on designing platforms that translate NDMO, PDPL, and NCA ECC obligations into measurable, auditable software controls — turning regulatory text into operational practice.
 
 ---
 
