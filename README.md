@@ -63,10 +63,11 @@ in Arabic and English as true equals, and no output is adopted without human app
 
 ### 📜 الحقوق والإفصاح · Rights & disclosure
 
-- **المصدر منشور للاطّلاع، وغير مرخَّص لإعادة الاستخدام.** لا يوجد ملف ترخيص وكل
-  الحقوق محفوظة — والنشر هنا للمراجعة والتدقيق، لا للنسخ أو البناء عليه.
-  **Source is published for inspection and not licensed for reuse.** There is no licence
-  file and all rights are reserved.
+- **المستودعات خاصة، والمنشور هو المنتَج لا الشيفرة.** المنصّة حيّة ويمكن تفحّصها
+  بالكامل — أما الشيفرة والمواصفات فغير منشورة، وكل الحقوق محفوظة.
+  **The repositories are private; what is published is the product, not the code.** The
+  platform is live and can be inspected in full; the code and the specification behind it
+  are not published, and all rights are reserved.
 - **أدوات الذكاء الاصطناعي مُعلَنة:** يُستخدم Claude Code أداةَ تطوير تحت إشرافي؛
   والقرارات المعمارية والتنظيمية والصياغة العربية مسؤوليتي وحدي.
   Claude Code is used as a development tool under my supervision; the architectural,
